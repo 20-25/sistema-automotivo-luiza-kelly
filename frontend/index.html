@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema Automotivo</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f6f8fb; color: #1f2d44; }
+        header { background: #0a4687; color: white; padding: 22px 48px; }
+        main { max-width: 1180px; margin: 28px auto; background: white; padding: 28px; border-radius: 18px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+        .filtros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 22px; }
+        label { font-weight: bold; font-size: 14px; }
+        input, select { width: 100%; padding: 12px; border: 1px solid #c6ceda; border-radius: 10px; margin-top: 6px; }
+        button { background: #0a4687; color: white; border: none; padding: 13px 22px; border-radius: 10px; font-weight: bold; cursor: pointer; }
+        table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+        th, td { padding: 13px; border-bottom: 1px solid #e5e9f0; text-align: left; }
+        th { background: #e8eef7; }
+        .status { font-weight: bold; color: #0a7041; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Sistema Automotivo</h1>
+    <p>Gestão de estoque de veículos - CRUD com Java, Spring Boot e MySQL</p>
+</header>
+<main>
+    <h2>Consulta e filtro de veículos</h2>
+    <div class="filtros">
+        <div><label>Marca</label><select><option>Toyota</option><option>Honda</option></select></div>
+        <div><label>Status</label><select><option>DISPONIVEL</option><option>VENDIDO</option></select></div>
+        <div><label>Ano mínimo</label><input value="2020"></div>
+        <div><label>Preço máximo</label><input value="130000"></div>
+    </div>
+    <button>Filtrar veículos</button>
+    <table>
+        <thead><tr><th>ID</th><th>Marca</th><th>Modelo</th><th>Ano</th><th>Preço</th><th>Status</th></tr></thead>
+        <tbody>
+            <tr><td>1</td><td>Toyota</td><td>Corolla XEi</td><td>2022</td><td>R$ 126.900,00</td><td class="status">DISPONIVEL</td></tr>
+            <tr><td>6</td><td>Toyota</td><td>Yaris XL</td><td>2021</td><td>R$ 82.400,00</td><td class="status">DISPONIVEL</td></tr>
+        </tbody>
+    </table>
+</main>
+</body>
+</html>
